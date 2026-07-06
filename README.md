@@ -36,9 +36,8 @@ Catchhub_
 ```
 
 ## Live Demo
-catchhub-assignment.netlify.app
-
+https://catchhub-assignment.netlify.app
 ## GitHub Repository
-
+https://github.com/ajwaakram/catchhub-assignment
 ## Author
 Created by Sprout
