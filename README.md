@@ -36,10 +36,9 @@ Catchhub_
 ```
 
 ## Live Demo
-(Add your Netlify/Vercel link here)
+catchhub-assignment.netlify.app
 
 ## GitHub Repository
-(Add your GitHub repository link here)
 
 ## Author
 Created by Sprout
